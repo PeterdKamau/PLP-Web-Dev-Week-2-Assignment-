@@ -1,5 +1,3 @@
-# PLP-Web-Dev-Week-2-Assignment-
-The assignment meets the specifications including lists, tables and media (image) , html 5 form with various input types and attributes like placeholder, validation and semantic tags 
 <!DOCTYPE html>
 <html lang="en">
     <head>
@@ -43,7 +41,7 @@ The assignment meets the specifications including lists, tables and media (image
 </table>
 <section>
     <h2>MEDIA</h2>
-    <img src="https://www.bing.com/images/search?view=detailV2&ccid=f60q8ddD&id=A24742C46B31B2248E1D429789699BD572D5C62C&thid=OIP.f60q8ddDM8ap4frICoUSHwHaKt&mediaurl=https%3A%2F%2Fwww.africanbookhub.co.ke%2Fwp-content%2Fuploads%2F2023%2F02%2FSpotlight-Pre-Tech-Grade-7.jpg&cdnurl=https%3A%2F%2Fth.bing.com%2Fth%2Fid%2FR.7fad2af1d74333c6a9e1fac80a85121f%3Frik%3DLMbVctWbaYmXQg%26pid%3DImgRaw%26r%3D0&exph=1446&expw=1000&q=Pretechnical+studies&FORM=IRPRST&ck=8E16859E1CC52C96AA472B194F5BA532&selectedIndex=0&itb=0&cw=567&ch=527&mode=overlay" alt=""Placeholder Image">
+    <img src="https://www.africanbookhub.co.ke/wp-content/uploads/2023/02/Spotlight-Pre-Tech-Grade-7.jpg" alt="Placeholder Image" width="300" height="200">
     </section>
     <section>
         <h2>Student Registration Form </h2>
